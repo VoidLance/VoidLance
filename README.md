@@ -1,5 +1,6 @@
 <div align="center">
   <img src='https://github.com/VoidLance/VoidLance/blob/4910fe8192a60e68e98c3a06cc28cc378979fc8e/Dusk.png' alt="Hello World, I'm Alistair Sweeting, also known as VoidLance!"/>
+  <img src='https://github.com/VoidLance/VoidLance/blob/df7be611d6423bf271ba05c4bdefefde3ea21148/vibrant-paint-8x.png' alt="Favourite Colour Palette"/>
 <h3>Full-Stack Developer &nbsp;•&nbsp; Front-End Developer &nbsp;•&nbsp; Back-End Developer &nbsp;•&nbsp; Cloud Developer</h3>
 <p>
 Building web applications and games from front to back — HTML, CSS, JavaScript, React, Python, SQL, PHP, C++, and Cloud.
