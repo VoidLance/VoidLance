@@ -1,5 +1,5 @@
 <div align="center">
-<h1>Hi, I'm Alistair, also known as VoidLance!</h1>
+  <img src='https://github.com/VoidLance/VoidLance/blob/4910fe8192a60e68e98c3a06cc28cc378979fc8e/Dusk.png' alt="Hello World, I'm Alistair Sweeting, also known as VoidLance!"/>
 <h3>Full-Stack Developer &nbsp;•&nbsp; Front-End Developer &nbsp;•&nbsp; Back-End Developer &nbsp;•&nbsp; Cloud Developer</h3>
 <p>
 Building web applications and games from front to back — HTML, CSS, JavaScript, React, Python, SQL, PHP, C++, and Cloud.
@@ -19,7 +19,6 @@ Building web applications and games from front to back — HTML, CSS, JavaScript
 <a href="https://github.com/VoidLance">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub"/>
 </a>
-  <img src='https://github.com/VoidLance/VoidLance/blob/4910fe8192a60e68e98c3a06cc28cc378979fc8e/Dusk.png'/>
 </div>
 <h2>About Me</h2>
 <table>
