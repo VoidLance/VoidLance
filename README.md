@@ -24,6 +24,7 @@ Building web applications and games from front to back — HTML, CSS, JavaScript
 <table>
   <tr>
     <td width="65%">
+      <p>Pronouns: any/any</p>
     <p>I am an aspiring <strong>Full-Stack Developer</strong> with a passion for building clean, performant, and user-friendly web applications that solve real-world problems.</p>
     <h3>My primary interests include:</h3>
     <ul>
